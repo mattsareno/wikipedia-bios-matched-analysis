@@ -1,0 +1,6 @@
+data/
+*.jsonl
+NRC-VAD-Lexicon*
+.DS_Store
+__MACOSX/
+.ipynb_checkpoints/
